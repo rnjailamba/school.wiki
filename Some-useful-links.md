@@ -9,5 +9,6 @@ https://gist.github.com/rnjailamba/51bd1fb81c5627ecdd13
 http://www.infocinc.com/blog/deploy-keystonejs-to-heroku/
 
 brandText > p:first-child
+
 <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 <meta id="vp" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
