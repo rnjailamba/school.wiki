@@ -7,7 +7,9 @@ https://gist.github.com/rnjailamba/51bd1fb81c5627ecdd13
 
 ## Deploy
 http://www.infocinc.com/blog/deploy-keystonejs-to-heroku/
+http://stackoverflow.com/questions/18406721/heroku-does-not-appear-to-be-a-git-repository
 
+##CSS fixes
 brandText > p:first-child
 
 <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
