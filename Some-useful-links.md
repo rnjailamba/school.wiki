@@ -5,6 +5,9 @@ http://risq.github.io/jquery-advanced-news-ticker/index.html
 https://github.com/keystonejs/keystone/issues/143
 https://gist.github.com/rnjailamba/51bd1fb81c5627ecdd13
 
+## Keystone to heroku   
+http://www.infocinc.com/blog/deploy-keystonejs-to-heroku/
+
 ## Deploy
 http://www.infocinc.com/blog/deploy-keystonejs-to-heroku/
 http://stackoverflow.com/questions/18406721/heroku-does-not-appear-to-be-a-git-repository
