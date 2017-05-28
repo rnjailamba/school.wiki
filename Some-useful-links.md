@@ -20,3 +20,6 @@ brandText > p:first-child
 
 ##Map 
 https://www.embed-map.com/
+
+bigrock
+Also you need to add a CNAME record for www pointing to the heroku Change the name servers to the default BigRock name servers and add A record pointing to the hosting domain
